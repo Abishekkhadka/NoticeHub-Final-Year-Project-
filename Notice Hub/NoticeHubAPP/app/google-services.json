@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761939025026",
+    "project_id": "noticehub-df482",
+    "storage_bucket": "noticehub-df482.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761939025026:android:af1ea13b6a82cb8e09689b",
+        "android_client_info": {
+          "package_name": "com.prem.noticehubapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwXDpfyurBudnRI0audG9fuLZFWpsw53A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

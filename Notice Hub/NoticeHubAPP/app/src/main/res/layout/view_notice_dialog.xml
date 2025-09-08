@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@android:color/white">
+    <!--    tools:context=".ViewNoticeDialog">-->
+
+    <ScrollView
+        android:layout_width="350dp"
+        android:layout_height="430dp"
+        android:fillViewport="true"
+        tools:ignore="UselessParent,TextSizeCheck">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/dialog_background"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Header with back button -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tvBackBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:padding="8dp"
+                    app:drawableStartCompat="@drawable/back_arrow_icon" />
+
+                <TextView
+                    android:id="@+id/view_notice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:text="@string/view_notice"
+                    android:textColor="@color/app_blue"
+                    android:textSize="24sp"
+                    android:fontFamily="@font/inria_sans_bold" />
+            </FrameLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/darker_gray" />
+
+
+            <!-- Notice Title -->
+            <TextView
+                android:id="@+id/tvNoticeTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawablePadding="8dp"
+                android:text="@string/notice_title"
+                android:textColor="@android:color/black"
+                android:textSize="22sp"
+                android:fontFamily="@font/inria_sans_bold"
+                app:drawableStartCompat="@drawable/notice_announcement_icon"
+                app:drawableTint="@color/app_blue" />
+
+            <!-- Notice Content -->
+            <TextView
+                android:id="@+id/tvNoticeDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/description"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                android:fontFamily="@font/inria_sans_regular"/>
+
+            <!-- Notice Date -->
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="16dp"
+                android:text="@string/date"
+                android:textColor="@android:color/black"
+                android:textSize="14sp"
+                android:fontFamily="@font/inria_sans_italic"/>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/darker_gray"
+                android:importantForAccessibility="no" />
+
+            <!-- PDF Attachment -->
+            <LinearLayout
+                android:id="@+id/file_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/iv_file_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginEnd="8dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/file_icon" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvFile"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/app_blue"
+                        android:textSize="16sp"
+                        android:fontFamily="@font/inria_sans_bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="15dp"
+                android:background="@android:color/darker_gray"
+                android:importantForAccessibility="no" />
+            <TextView
+                android:id="@+id/publisher"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="5dp"
+                android:text="@string/publisher_name"
+                android:textColor="@android:color/black"
+                android:textSize="14sp"
+                android:fontFamily="@font/inria_sans_italic" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

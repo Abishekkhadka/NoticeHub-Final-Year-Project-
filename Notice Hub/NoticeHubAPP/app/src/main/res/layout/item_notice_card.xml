@@ -1,0 +1,84 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/light_blue"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/iv_notice_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/notice_announcement_icon"
+            app:tint="@color/app_blue"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_new_indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/new_indicator_background"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:text="New"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            android:fontFamily="@font/inria_sans_bold"
+            android:visibility="gone"
+            tools:visibility="visible"
+            app:layout_constraintStart_toEndOf="@+id/iv_notice_icon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_notice_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:fontFamily="@font/inria_sans_bold"
+            app:layout_constraintEnd_toStartOf="@+id/tv_view"
+            app:layout_constraintStart_toEndOf="@+id/iv_notice_icon"
+            app:layout_constraintTop_toBottomOf="@+id/tv_new_indicator"
+            app:layout_goneMarginTop="0dp"
+            tools:text="Final Exam Schedule" />
+
+        <TextView
+            android:id="@+id/tv_notice_date"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="14sp"
+            android:fontFamily="@font/inria_sans_regular"
+            app:layout_constraintEnd_toStartOf="@+id/tv_view"
+            app:layout_constraintStart_toStartOf="@+id/tv_notice_title"
+            app:layout_constraintTop_toBottomOf="@+id/tv_notice_title"
+            tools:text="Aug 25, 2025" />
+
+        <TextView
+            android:id="@+id/tv_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View"
+            android:textColor="@color/app_blue"
+            android:fontFamily="@font/inria_sans_bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

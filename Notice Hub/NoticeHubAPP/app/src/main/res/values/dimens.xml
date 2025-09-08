@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Defines the horizontal margin between filter buttons -->
+    <dimen name="button_margin_end">8dp</dimen>
+</resources>

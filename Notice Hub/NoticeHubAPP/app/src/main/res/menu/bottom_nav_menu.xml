@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/home_icon"
+        android:title="@string/home"
+        android:fontFamily="@font/inria_sans_regular"/>
+
+    <item
+        android:id="@+id/navigation_notices"
+        android:icon="@drawable/notices_icon"
+        android:title="@string/notices"
+        android:fontFamily="@font/inria_sans_regular"/>
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/profile_icon"
+        android:title="@string/profile"
+        android:fontFamily="@font/inria_sans_regular"/>
+</menu>

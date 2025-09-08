@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="350dp"
+        android:layout_height="480dp"
+        android:background="@drawable/dialog_background"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp"
+
+        tools:ignore="MissingConstraints,UselessParent,TextSizeCheck">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvBackBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                app:drawableStartCompat="@drawable/back_arrow_icon"
+                tools:ignore="VisualLintOverlap" />
+
+            <!-- Welcome Text -->
+            <TextView
+                android:id="@+id/welcome_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/contact_us"
+                android:textColor="@color/app_blue"
+                android:textSize="24sp"
+                android:fontFamily="@font/inria_sans_bold" />
+
+        </FrameLayout>
+
+        <!-- Password Input -->
+
+        <TextView
+            android:layout_marginTop="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text="@string/abishek_khadka"
+            android:textSize="20sp"
+            android:textColor="@color/app_blue"
+            android:fontFamily="@font/inria_sans_bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/black"/>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text="@string/email_abhishekkhadka26_gmail_com"
+            android:textSize="16sp"
+            android:fontFamily="@font/inria_sans_bold" />
+
+
+
+        <TextView
+            android:layout_marginTop="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text="@string/prem_rawal"
+            android:textSize="20sp"
+            android:textColor="@color/app_blue"
+
+            android:fontFamily="@font/inria_sans_bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/black"/>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text="@string/email_rawalprem274_gmail_com"
+            android:textSize="16sp"
+            android:fontFamily="@font/inria_sans_bold" />
+
+
+
+
+        <TextView
+            android:layout_marginTop="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text="@string/sandesh_chaudhary"
+            android:textColor="@color/app_blue"
+
+            android:textSize="20sp"
+            android:fontFamily="@font/inria_sans_bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/black"/>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text="@string/email_c_sandesh575_gmail_com"
+            android:textSize="16sp"
+            android:fontFamily="@font/inria_sans_bold" />
+
+
+
+
+
+        <TextView
+            android:layout_marginTop="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/app_blue"
+
+            android:layout_gravity="start"
+            android:text="@string/bikash_sunar"
+            android:textSize="20sp"
+            android:fontFamily="@font/inria_sans_bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/black"/>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:text="@string/email_bikashsunar0446_gmail_com"
+            android:textSize="16sp"
+            android:fontFamily="@font/inria_sans_bold" />
+
+
+
+
+
+        <ProgressBar
+                android:id="@+id/progress_bar"
+                style="?android:attr/progressBarStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone"/>
+
+
+    </LinearLayout>
+</LinearLayout>
